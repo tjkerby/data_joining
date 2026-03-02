@@ -1,0 +1,10 @@
+Metadata-Version: 2.4
+Name: stat386-joining-lecture
+Version: 0.1.0
+Summary: Lecture demos for joining data together in pandas
+Requires-Python: >=3.10
+Requires-Dist: pandas>=2.2
+Requires-Dist: numpy>=1.26
+Requires-Dist: requests>=2.31
+Requires-Dist: matplotlib>=3.8
+Requires-Dist: jupyterlab>=4.0

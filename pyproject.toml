@@ -1,0 +1,16 @@
+[project]
+name = "stat386-joining-lecture"
+version = "0.1.0"
+description = "Lecture demos for joining data together in pandas"
+requires-python = ">=3.10"
+dependencies = [
+  "pandas>=2.2",
+  "numpy>=1.26",
+  "requests>=2.31",
+  "matplotlib>=3.8",
+  "jupyterlab>=4.0",
+]
+
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"

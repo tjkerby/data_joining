@@ -1,0 +1,7 @@
+README.md
+pyproject.toml
+stat386_joining_lecture.egg-info/PKG-INFO
+stat386_joining_lecture.egg-info/SOURCES.txt
+stat386_joining_lecture.egg-info/dependency_links.txt
+stat386_joining_lecture.egg-info/requires.txt
+stat386_joining_lecture.egg-info/top_level.txt
